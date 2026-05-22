@@ -26,7 +26,7 @@ export function Footer({ siteName, description }: Props) {
               {[
                 { href: "/", label: "ホーム" },
                 { href: "/articles", label: "記事一覧" },
-                { href: "/admin", label: "管理画面" },
+                ...(process.env.NODE_ENV !== "production" ? [{ href: "/admin", label: "管理画面" }] : []),
               ].map((item) => (
                 <Link
                   key={item.href}

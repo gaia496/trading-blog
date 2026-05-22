@@ -86,13 +86,7 @@ export default function HomePage() {
 
             {articles.length === 0 && (
               <div className="rounded-2xl border border-dashed border-white/10 py-20 text-center">
-                <p className="text-gray-500 text-sm mb-3">記事がまだありません</p>
-                <Link
-                  href="/admin/new"
-                  className="text-amber-400 text-sm hover:text-amber-300"
-                >
-                  最初の記事を書く →
-                </Link>
+                <p className="text-gray-500 text-sm">記事がまだありません</p>
               </div>
             )}
           </div>
